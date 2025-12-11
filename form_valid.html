@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form id="myForm">
+  <input id="name" type="text" placeholder="Enter Name"><br><br>
+  <input id="email" type="email" placeholder="Enter Email"><br><br>
+  <button type="submit">Submit</button>
+</form>
+
+<p id="error" style="color: red;"></p>
+
+<script>
+  let form = document.getElementById("myForm");
+  let errorMsg = document.getElementById("error");
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+
+    if (name === "" || email === "") {
+      errorMsg.innerText = "Please fill all fields";
+    } else {
+      errorMsg.innerText = "";
+      alert("Form submitted!");
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 id="count">0</h2>
+<button id="increaseBtn">Increase</button>
+
+<script>
+  let count = 0;
+  let btn = document.getElementById("increaseBtn");
+  let display = document.getElementById("count");
+
+  btn.addEventListener("click", function() {
+    count = count + 1;
+    display.innerText = count;
+  });
+</script>
+
+</body>
+</html>
